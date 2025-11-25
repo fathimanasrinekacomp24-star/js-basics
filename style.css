@@ -1,0 +1,11 @@
+h1{
+    font-style: italic;
+    text-decoration-line: underline;
+    text-align: center;
+}
+h2{
+    font-style: initial;
+}
+body{
+    background-color: lightgoldenrodyellow;
+}
